@@ -1,4 +1,4 @@
-# LayerMind · 多图空间推理评测基准
+# LayerMind
 
 <p align="center">
   <a href="https://walnutpz.github.io/layermind/">项目主页</a> &nbsp;·&nbsp;
