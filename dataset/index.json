@@ -1,0 +1,606 @@
+{
+  "name": "LayerMind",
+  "tasks": {
+    "excavation": "挖方复核",
+    "flooding": "漫流进水",
+    "seating": "座席通视",
+    "mirrors": "镜面巡检",
+    "fiber": "光纤追踪",
+    "pcb": "PCB 返修",
+    "scheduling": "车辆错峰",
+    "cold_chain": "冷链接驳",
+    "bayonet": "卡口旋入",
+    "probe": "探头检修"
+  },
+  "items": [
+    {
+      "id": "01",
+      "task": "excavation",
+      "group": "场地测绘",
+      "difficulty": "Easy",
+      "instruction": "questions/01/instruction.md",
+      "images": [
+        "questions/01/01.png",
+        "questions/01/02.png",
+        "questions/01/03.png"
+      ]
+    },
+    {
+      "id": "02",
+      "task": "excavation",
+      "group": "场地测绘",
+      "difficulty": "Medium",
+      "instruction": "questions/02/instruction.md",
+      "images": [
+        "questions/02/01.png",
+        "questions/02/02.png",
+        "questions/02/03.png",
+        "questions/02/04.png"
+      ]
+    },
+    {
+      "id": "03",
+      "task": "excavation",
+      "group": "场地测绘",
+      "difficulty": "Hard",
+      "instruction": "questions/03/instruction.md",
+      "images": [
+        "questions/03/01.png",
+        "questions/03/02.png",
+        "questions/03/03.png",
+        "questions/03/04.png",
+        "questions/03/05.png",
+        "questions/03/06.png"
+      ]
+    },
+    {
+      "id": "04",
+      "task": "excavation",
+      "group": "场地测绘",
+      "difficulty": "Hard",
+      "instruction": "questions/04/instruction.md",
+      "images": [
+        "questions/04/01.png",
+        "questions/04/02.png",
+        "questions/04/03.png",
+        "questions/04/04.png",
+        "questions/04/05.png",
+        "questions/04/06.png"
+      ]
+    },
+    {
+      "id": "05",
+      "task": "flooding",
+      "group": "场地测绘",
+      "difficulty": "Easy",
+      "instruction": "questions/05/instruction.md",
+      "images": [
+        "questions/05/01.png",
+        "questions/05/02.png",
+        "questions/05/03.png"
+      ]
+    },
+    {
+      "id": "06",
+      "task": "flooding",
+      "group": "场地测绘",
+      "difficulty": "Medium",
+      "instruction": "questions/06/instruction.md",
+      "images": [
+        "questions/06/01.png",
+        "questions/06/02.png",
+        "questions/06/03.png",
+        "questions/06/04.png"
+      ]
+    },
+    {
+      "id": "07",
+      "task": "flooding",
+      "group": "场地测绘",
+      "difficulty": "Hard",
+      "instruction": "questions/07/instruction.md",
+      "images": [
+        "questions/07/01.png",
+        "questions/07/02.png",
+        "questions/07/03.png",
+        "questions/07/04.png",
+        "questions/07/05.png",
+        "questions/07/06.png"
+      ]
+    },
+    {
+      "id": "08",
+      "task": "flooding",
+      "group": "场地测绘",
+      "difficulty": "Hard",
+      "instruction": "questions/08/instruction.md",
+      "images": [
+        "questions/08/01.png",
+        "questions/08/02.png",
+        "questions/08/03.png",
+        "questions/08/04.png",
+        "questions/08/05.png",
+        "questions/08/06.png"
+      ]
+    },
+    {
+      "id": "09",
+      "task": "seating",
+      "group": "通视与反射",
+      "difficulty": "Easy",
+      "instruction": "questions/09/instruction.md",
+      "images": [
+        "questions/09/01.png",
+        "questions/09/02.png",
+        "questions/09/03.png"
+      ]
+    },
+    {
+      "id": "10",
+      "task": "seating",
+      "group": "通视与反射",
+      "difficulty": "Medium",
+      "instruction": "questions/10/instruction.md",
+      "images": [
+        "questions/10/01.png",
+        "questions/10/02.png",
+        "questions/10/03.png",
+        "questions/10/04.png"
+      ]
+    },
+    {
+      "id": "11",
+      "task": "seating",
+      "group": "通视与反射",
+      "difficulty": "Hard",
+      "instruction": "questions/11/instruction.md",
+      "images": [
+        "questions/11/01.png",
+        "questions/11/02.png",
+        "questions/11/03.png",
+        "questions/11/04.png",
+        "questions/11/05.png",
+        "questions/11/06.png"
+      ]
+    },
+    {
+      "id": "12",
+      "task": "seating",
+      "group": "通视与反射",
+      "difficulty": "Hard",
+      "instruction": "questions/12/instruction.md",
+      "images": [
+        "questions/12/01.png",
+        "questions/12/02.png",
+        "questions/12/03.png",
+        "questions/12/04.png",
+        "questions/12/05.png",
+        "questions/12/06.png"
+      ]
+    },
+    {
+      "id": "13",
+      "task": "mirrors",
+      "group": "通视与反射",
+      "difficulty": "Easy",
+      "instruction": "questions/13/instruction.md",
+      "images": [
+        "questions/13/01.png",
+        "questions/13/02.png",
+        "questions/13/03.png"
+      ]
+    },
+    {
+      "id": "14",
+      "task": "mirrors",
+      "group": "通视与反射",
+      "difficulty": "Medium",
+      "instruction": "questions/14/instruction.md",
+      "images": [
+        "questions/14/01.png",
+        "questions/14/02.png",
+        "questions/14/03.png",
+        "questions/14/04.png"
+      ]
+    },
+    {
+      "id": "15",
+      "task": "mirrors",
+      "group": "通视与反射",
+      "difficulty": "Hard",
+      "instruction": "questions/15/instruction.md",
+      "images": [
+        "questions/15/01.png",
+        "questions/15/02.png",
+        "questions/15/03.png",
+        "questions/15/04.png",
+        "questions/15/05.png",
+        "questions/15/06.png"
+      ]
+    },
+    {
+      "id": "16",
+      "task": "mirrors",
+      "group": "通视与反射",
+      "difficulty": "Hard",
+      "instruction": "questions/16/instruction.md",
+      "images": [
+        "questions/16/01.png",
+        "questions/16/02.png",
+        "questions/16/03.png",
+        "questions/16/04.png",
+        "questions/16/05.png",
+        "questions/16/06.png"
+      ]
+    },
+    {
+      "id": "17",
+      "task": "fiber",
+      "group": "跨层布线",
+      "difficulty": "Easy",
+      "instruction": "questions/17/instruction.md",
+      "images": [
+        "questions/17/01.png",
+        "questions/17/02.png",
+        "questions/17/03.png",
+        "questions/17/04.png"
+      ]
+    },
+    {
+      "id": "18",
+      "task": "fiber",
+      "group": "跨层布线",
+      "difficulty": "Medium",
+      "instruction": "questions/18/instruction.md",
+      "images": [
+        "questions/18/01.png",
+        "questions/18/02.png",
+        "questions/18/03.png",
+        "questions/18/04.png",
+        "questions/18/05.png",
+        "questions/18/06.png"
+      ]
+    },
+    {
+      "id": "19",
+      "task": "fiber",
+      "group": "跨层布线",
+      "difficulty": "Hard",
+      "instruction": "questions/19/instruction.md",
+      "images": [
+        "questions/19/01.png",
+        "questions/19/02.png",
+        "questions/19/03.png",
+        "questions/19/04.png",
+        "questions/19/05.png",
+        "questions/19/06.png",
+        "questions/19/07.png",
+        "questions/19/08.png"
+      ]
+    },
+    {
+      "id": "20",
+      "task": "fiber",
+      "group": "跨层布线",
+      "difficulty": "Hard",
+      "instruction": "questions/20/instruction.md",
+      "images": [
+        "questions/20/01.png",
+        "questions/20/02.png",
+        "questions/20/03.png",
+        "questions/20/04.png",
+        "questions/20/05.png",
+        "questions/20/06.png",
+        "questions/20/07.png",
+        "questions/20/08.png"
+      ]
+    },
+    {
+      "id": "21",
+      "task": "pcb",
+      "group": "跨层布线",
+      "difficulty": "Easy",
+      "instruction": "questions/21/instruction.md",
+      "images": [
+        "questions/21/01.png",
+        "questions/21/02.png",
+        "questions/21/03.png",
+        "questions/21/04.png"
+      ]
+    },
+    {
+      "id": "22",
+      "task": "pcb",
+      "group": "跨层布线",
+      "difficulty": "Medium",
+      "instruction": "questions/22/instruction.md",
+      "images": [
+        "questions/22/01.png",
+        "questions/22/02.png",
+        "questions/22/03.png",
+        "questions/22/04.png",
+        "questions/22/05.png",
+        "questions/22/06.png"
+      ]
+    },
+    {
+      "id": "23",
+      "task": "pcb",
+      "group": "跨层布线",
+      "difficulty": "Hard",
+      "instruction": "questions/23/instruction.md",
+      "images": [
+        "questions/23/01.png",
+        "questions/23/02.png",
+        "questions/23/03.png",
+        "questions/23/04.png",
+        "questions/23/05.png",
+        "questions/23/06.png",
+        "questions/23/07.png"
+      ]
+    },
+    {
+      "id": "24",
+      "task": "pcb",
+      "group": "跨层布线",
+      "difficulty": "Hard",
+      "instruction": "questions/24/instruction.md",
+      "images": [
+        "questions/24/01.png",
+        "questions/24/02.png",
+        "questions/24/03.png",
+        "questions/24/04.png",
+        "questions/24/05.png",
+        "questions/24/06.png",
+        "questions/24/07.png",
+        "questions/24/08.png"
+      ]
+    },
+    {
+      "id": "25",
+      "task": "scheduling",
+      "group": "仓储时空协调",
+      "difficulty": "Easy",
+      "instruction": "questions/25/instruction.md",
+      "images": [
+        "questions/25/01.png",
+        "questions/25/02.png",
+        "questions/25/03.png",
+        "questions/25/04.png"
+      ]
+    },
+    {
+      "id": "26",
+      "task": "scheduling",
+      "group": "仓储时空协调",
+      "difficulty": "Medium",
+      "instruction": "questions/26/instruction.md",
+      "images": [
+        "questions/26/01.png",
+        "questions/26/02.png",
+        "questions/26/03.png",
+        "questions/26/04.png",
+        "questions/26/05.png",
+        "questions/26/06.png"
+      ]
+    },
+    {
+      "id": "27",
+      "task": "scheduling",
+      "group": "仓储时空协调",
+      "difficulty": "Hard",
+      "instruction": "questions/27/instruction.md",
+      "images": [
+        "questions/27/01.png",
+        "questions/27/02.png",
+        "questions/27/03.png",
+        "questions/27/04.png",
+        "questions/27/05.png",
+        "questions/27/06.png",
+        "questions/27/07.png",
+        "questions/27/08.png"
+      ]
+    },
+    {
+      "id": "28",
+      "task": "scheduling",
+      "group": "仓储时空协调",
+      "difficulty": "Hard",
+      "instruction": "questions/28/instruction.md",
+      "images": [
+        "questions/28/01.png",
+        "questions/28/02.png",
+        "questions/28/03.png",
+        "questions/28/04.png",
+        "questions/28/05.png",
+        "questions/28/06.png",
+        "questions/28/07.png",
+        "questions/28/08.png"
+      ]
+    },
+    {
+      "id": "29",
+      "task": "cold_chain",
+      "group": "仓储时空协调",
+      "difficulty": "Easy",
+      "instruction": "questions/29/instruction.md",
+      "images": [
+        "questions/29/01.png",
+        "questions/29/02.png",
+        "questions/29/03.png",
+        "questions/29/04.png"
+      ]
+    },
+    {
+      "id": "30",
+      "task": "cold_chain",
+      "group": "仓储时空协调",
+      "difficulty": "Medium",
+      "instruction": "questions/30/instruction.md",
+      "images": [
+        "questions/30/01.png",
+        "questions/30/02.png",
+        "questions/30/03.png",
+        "questions/30/04.png",
+        "questions/30/05.png",
+        "questions/30/06.png"
+      ]
+    },
+    {
+      "id": "31",
+      "task": "cold_chain",
+      "group": "仓储时空协调",
+      "difficulty": "Hard",
+      "instruction": "questions/31/instruction.md",
+      "images": [
+        "questions/31/01.png",
+        "questions/31/02.png",
+        "questions/31/03.png",
+        "questions/31/04.png",
+        "questions/31/05.png",
+        "questions/31/06.png",
+        "questions/31/07.png"
+      ]
+    },
+    {
+      "id": "32",
+      "task": "cold_chain",
+      "group": "仓储时空协调",
+      "difficulty": "Hard",
+      "instruction": "questions/32/instruction.md",
+      "images": [
+        "questions/32/01.png",
+        "questions/32/02.png",
+        "questions/32/03.png",
+        "questions/32/04.png",
+        "questions/32/05.png",
+        "questions/32/06.png",
+        "questions/32/07.png",
+        "questions/32/08.png"
+      ]
+    },
+    {
+      "id": "33",
+      "task": "bayonet",
+      "group": "机械装配与检修",
+      "difficulty": "Easy",
+      "instruction": "questions/33/instruction.md",
+      "images": [
+        "questions/33/01.png",
+        "questions/33/02.png",
+        "questions/33/03.png",
+        "questions/33/04.png"
+      ]
+    },
+    {
+      "id": "34",
+      "task": "bayonet",
+      "group": "机械装配与检修",
+      "difficulty": "Medium",
+      "instruction": "questions/34/instruction.md",
+      "images": [
+        "questions/34/01.png",
+        "questions/34/02.png",
+        "questions/34/03.png",
+        "questions/34/04.png",
+        "questions/34/05.png",
+        "questions/34/06.png"
+      ]
+    },
+    {
+      "id": "35",
+      "task": "bayonet",
+      "group": "机械装配与检修",
+      "difficulty": "Hard",
+      "instruction": "questions/35/instruction.md",
+      "images": [
+        "questions/35/01.png",
+        "questions/35/02.png",
+        "questions/35/03.png",
+        "questions/35/04.png",
+        "questions/35/05.png",
+        "questions/35/06.png",
+        "questions/35/07.png",
+        "questions/35/08.png"
+      ]
+    },
+    {
+      "id": "36",
+      "task": "bayonet",
+      "group": "机械装配与检修",
+      "difficulty": "Hard",
+      "instruction": "questions/36/instruction.md",
+      "images": [
+        "questions/36/01.png",
+        "questions/36/02.png",
+        "questions/36/03.png",
+        "questions/36/04.png",
+        "questions/36/05.png",
+        "questions/36/06.png",
+        "questions/36/07.png",
+        "questions/36/08.png"
+      ]
+    },
+    {
+      "id": "37",
+      "task": "probe",
+      "group": "机械装配与检修",
+      "difficulty": "Easy",
+      "instruction": "questions/37/instruction.md",
+      "images": [
+        "questions/37/01.png",
+        "questions/37/02.png",
+        "questions/37/03.png",
+        "questions/37/04.png"
+      ]
+    },
+    {
+      "id": "38",
+      "task": "probe",
+      "group": "机械装配与检修",
+      "difficulty": "Medium",
+      "instruction": "questions/38/instruction.md",
+      "images": [
+        "questions/38/01.png",
+        "questions/38/02.png",
+        "questions/38/03.png",
+        "questions/38/04.png",
+        "questions/38/05.png",
+        "questions/38/06.png"
+      ]
+    },
+    {
+      "id": "39",
+      "task": "probe",
+      "group": "机械装配与检修",
+      "difficulty": "Hard",
+      "instruction": "questions/39/instruction.md",
+      "images": [
+        "questions/39/01.png",
+        "questions/39/02.png",
+        "questions/39/03.png",
+        "questions/39/04.png",
+        "questions/39/05.png",
+        "questions/39/06.png",
+        "questions/39/07.png"
+      ]
+    },
+    {
+      "id": "40",
+      "task": "probe",
+      "group": "机械装配与检修",
+      "difficulty": "Hard",
+      "instruction": "questions/40/instruction.md",
+      "images": [
+        "questions/40/01.png",
+        "questions/40/02.png",
+        "questions/40/03.png",
+        "questions/40/04.png",
+        "questions/40/05.png",
+        "questions/40/06.png",
+        "questions/40/07.png",
+        "questions/40/08.png"
+      ]
+    }
+  ]
+}

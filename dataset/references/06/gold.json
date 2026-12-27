@@ -1,0 +1,53 @@
+{
+  "answer": {
+    "rank": [
+      "B",
+      "C",
+      "A",
+      "D"
+    ]
+  },
+  "evidence": {
+    "levels": {
+      "A": 78,
+      "B": 75,
+      "C": 76,
+      "D": 80
+    },
+    "switches": {
+      "A": [
+        [],
+        [
+          13
+        ]
+      ],
+      "B": [
+        [],
+        [
+          6
+        ]
+      ],
+      "C": [
+        [
+          10
+        ],
+        []
+      ],
+      "D": [
+        [
+          5
+        ],
+        [
+          7,
+          8
+        ]
+      ]
+    },
+    "paths": {
+      "A": "UUJRRRURRDRJD",
+      "B": "URRDRDDRDDRDDR",
+      "C": "UURULLLLLDDDRDDRDDLDDLUJRRDDLJ",
+      "D": "UURULLLLLDDLUUJL"
+    }
+  }
+}

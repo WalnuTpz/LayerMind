@@ -1,0 +1,45 @@
+{
+  "answer": {
+    "rank": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ]
+  },
+  "evidence": {
+    "levels": {
+      "A": 74,
+      "B": 75,
+      "C": 64,
+      "D": 71
+    },
+    "locks": [
+      17,
+      19,
+      48
+    ],
+    "paths": {
+      "A": [
+        17,
+        12,
+        "RRRUULLLDLDLLLLDDDDDRURRRDDRUUR"
+      ],
+      "B": [
+        2,
+        12,
+        "RDDDDRD"
+      ],
+      "C": [
+        11,
+        3,
+        "LLLDDLLLLLULU"
+      ],
+      "D": [
+        17,
+        12,
+        "RRRUUUUULLUUU"
+      ]
+    }
+  }
+}

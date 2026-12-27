@@ -1,0 +1,5 @@
+INITIAL = 51
+
+TANK = 58
+
+SUPPLY = (29, 21)

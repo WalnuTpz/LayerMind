@@ -1,0 +1,36 @@
+{
+  "answer": {
+    "rank": [
+      "D",
+      "A",
+      "C",
+      "B"
+    ]
+  },
+  "evidence": {
+    "levels": {
+      "A": 72,
+      "B": 74,
+      "C": 73,
+      "D": 67
+    },
+    "paths": {
+      "A": [
+        "LDDDRRURURRUUUUU",
+        "RURUUUR"
+      ],
+      "B": [
+        "LDDDRDRDRRU",
+        "RUUUURRDDDDLDDRD"
+      ],
+      "C": [
+        "LDDDDLDL",
+        "RUULULLLLLDDDRRRDDDLLD"
+      ],
+      "D": [
+        "LDLULLLURUR",
+        "RUULULLD"
+      ]
+    }
+  }
+}

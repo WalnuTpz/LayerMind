@@ -1,0 +1,22 @@
+{
+  "answer": {
+    "rank": [
+      "A",
+      "D",
+      "B",
+      "C"
+    ]
+  },
+  "evidence": {
+    "volumes": {
+      "A": 22.335649282171527,
+      "B": 20.766013227491932,
+      "C": 17.16159006684773,
+      "D": 21.127590749980957
+    },
+    "route": [
+      "EEEENNNNENNNENNEEEENEN",
+      "NEEENNNNENNNNNEEEEENEE"
+    ]
+  }
+}
